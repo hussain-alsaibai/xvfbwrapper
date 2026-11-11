@@ -38,10 +38,12 @@ display or input device. Only a network layer is necessary.
 
 ## Installation
 
-Official releases are published on [PyPI][pypi-home]:
+This package is not on PyPI. The name `xvfbwrapper` on PyPI belongs to
+another maintainer's project, so `pip install xvfbwrapper` would fetch
+somebody else's code. Install this one from the repository instead:
 
 ```
-pip install xvfbwrapper
+pip install git+https://github.com/hussain-alsaibai/xvfbwrapper.git
 ```
 
 ----
